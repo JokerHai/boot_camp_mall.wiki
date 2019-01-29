@@ -6,6 +6,47 @@
 
 ### 1.2登录
 
+接口地址：
+
+​	URL地址：
+
+​			/authorizations/
+
+​	http请求方式：
+
+​				POST
+
+​	请求参数：
+
+​			JSON 或 表单
+
+| 参数名   | 类型 | 是否必须 | 说明   |
+| -------- | ---- | -------- | ------ |
+| username | str  | 是       | 用户名 |
+| password | str  | 是       | 密码   |
+
+返回示例：
+
+```json
+{
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjozMiwidXNlcm5hbWUiOiJqb2tlciIsImV4cCI6MTU0ODgyODQzNiwiZW1haWwiOiIifQ.peaVd7dU2XJ-XPie82zTKwzKhWyy8VGi4F21EDW6H4w",
+    "user_id": 32,
+    "username": "joker"
+}
+```
+
+错误示例：
+
+```json
+{
+    "username": [
+        "该字段不能为空。"
+    ]
+}
+```
+
+
+
 #### 		1.2.1 获取QQ登录地址
 
 接口链接
@@ -42,7 +83,15 @@ http:请求方式：
 
 请求参数
 
-​		无
+​		请求头 headers：
+
+​				key: Authorization
+
+​				value: JWT 空格  JWTToken
+
+说明：
+
+​		JWTToken 从登陆接口获取
 
 返回数据
 
@@ -81,6 +130,3 @@ http:请求方式：
 ## 4.订单管理
 
 ## 5:支付管理
-
-
-
