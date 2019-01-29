@@ -9,8 +9,7 @@
 接口地址：
 
 ​	URL地址：
-
-​			/authorizations/
+             /authorizations/
 
 ​	http请求方式：
 
