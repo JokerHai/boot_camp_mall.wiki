@@ -6,7 +6,7 @@
 
 ### 1.2登录
 
-#### 	1.2.1 获取QQ登录地址
+#### 		1.2.1 获取QQ登录地址
 
 接口链接
 
@@ -26,7 +26,43 @@ http请求方式:
 
 ```json
 {
-    "login_url": "https://graph.qq.com/oauth2.0/authorize?response_type=code&client_id=101474184&redirect_uri=http%3A%2F%2Fwww.meiduo.site%3A8080%2Foauth_callback.html&state=%2Fuser_center_info.html&scope=get_user_info
+  "login_url": "https://graph.qq.com/oauth2.0/authorize?response_type=code&client_id=101474184&redirect_uri=http%3A%2F%2Fwww.meiduo.site%3A8080%2Foauth_callback.html&state=%2F&scope=get_user_info"
+    }
+```
+
+### 1.3获取用户信息
+
+接口链接
+
+​		URL地址：/user/
+
+http:请求方式：
+
+​		GET
+
+请求参数
+
+​		无
+
+返回数据
+
+| 返回值       | 类型 | 是否必须 | 说明             |
+| :----------- | :--- | :------- | :--------------- |
+| id           | int  | 是       | 用户ID           |
+| username     | str  | 是       | 用户名           |
+| mobile       | str  | 是       | 手机号           |
+| email        | str  | 是       | email邮箱        |
+| email_active | bool | 是       | 邮箱是否通过验证 |
+
+返回实例
+
+```json
+{
+    "id": 32,
+    "username": "joker",
+    "mobile": "15011390890",
+    "email": "",
+    "email_active": false
 }
 ```
 
@@ -34,7 +70,7 @@ http请求方式:
 
 ## 2.商品管理
 
-
+​		
 
 
 
