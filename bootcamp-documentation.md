@@ -27,7 +27,7 @@ http请求方式:
 ```json
 {
   "login_url": "https://graph.qq.com/oauth2.0/authorize?response_type=code&client_id=101474184&redirect_uri=http%3A%2F%2Fwww.meiduo.site%3A8080%2Foauth_callback.html&state=%2F&scope=get_user_info"
-    }
+}
 ```
 
 ### 1.3获取用户信息
